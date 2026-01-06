@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Selenium.tests.TextBoxDP"/>
+      <class name="Selenium.tests.CheckBoxDP"/>
+      <class name="Selenium.tests.RadioButtonDP"/>
+      <class name="Selenium.tests.WebTablesDP"/>
+      <class name="Selenium.tests.ButtonsDP"/>
+      <class name="Selenium.tests.LinksDP"/>
+      <class name="Selenium.tests.BrokenLinksDP"/>
+      <class name="Selenium.tests.UploadAndDownloadDP"/>
+      <class name="Selenium.tests.DynamicPropertiesDP"/>    
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

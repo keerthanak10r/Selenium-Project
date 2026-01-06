@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-29T22:23:23 IST" name="Suite" finished-at="2025-12-29T22:27:08 IST" duration-ms="224815">
+    <groups>
+    </groups>
+    <test started-at="2025-12-29T22:23:23 IST" name="Test" finished-at="2025-12-29T22:27:08 IST" duration-ms="224815">
+      <class name="Selenium.tests.TextBoxDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.TextBoxDP@179ece50]" started-at="2025-12-29T22:23:23 IST" name="setUpDriver" finished-at="2025-12-29T22:23:30 IST" duration-ms="7060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testTextBox(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.util.List)[pri:0, instance:Selenium.tests.TextBoxDP@179ece50]" started-at="2025-12-29T22:23:30 IST" name="testTextBox" data-provider="userDetailsProvider" finished-at="2025-12-29T22:23:41 IST" duration-ms="10619" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Keerthana]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[keerthana@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[No 10, 3rd main road , Krishnanagar , bangalore-560080]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[No 10, 3rd main road Chennai-569833]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[[Keerthana, keerthana@gmail.com, No 10, 3rd main road , Krishnanagar , bangalore-560080, No 10, 3rd main road Chennai-569833]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTextBox -->
+        <test-method signature="testTextBox(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.util.List)[pri:0, instance:Selenium.tests.TextBoxDP@179ece50]" started-at="2025-12-29T22:23:41 IST" name="testTextBox" data-provider="userDetailsProvider" finished-at="2025-12-29T22:23:43 IST" duration-ms="2382" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Keerthana K]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[keerthana.k@example.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Bengaluru, KA 560080]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Chennai, TN 569833]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[[Keerthana K, keerthana.k@example.com, Bengaluru, KA 560080, Chennai, TN 569833]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTextBox -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.TextBoxDP@179ece50]" started-at="2025-12-29T22:23:43 IST" name="tearDown" finished-at="2025-12-29T22:23:51 IST" duration-ms="7565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.TextBoxDP -->
+      <class name="Selenium.tests.ButtonsDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.ButtonsDP@1a677343]" started-at="2025-12-29T22:25:00 IST" name="setUpDriver" finished-at="2025-12-29T22:25:06 IST" duration-ms="6307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testButtonsSequentially(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Selenium.tests.ButtonsDP@1a677343]" started-at="2025-12-29T22:25:06 IST" name="testButtonsSequentially" data-provider="buttonsProvider" finished-at="2025-12-29T22:25:16 IST" duration-ms="9426" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[You have done a double click]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[You have done a right click]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[You have done a dynamic click]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testButtonsSequentially -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.ButtonsDP@1a677343]" started-at="2025-12-29T22:25:16 IST" name="tearDown" finished-at="2025-12-29T22:25:23 IST" duration-ms="7024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.ButtonsDP -->
+      <class name="Selenium.tests.BrokenLinksDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.BrokenLinksDP@489115ef]" started-at="2025-12-29T22:25:55 IST" name="setUpDriver" finished-at="2025-12-29T22:26:01 IST" duration-ms="6311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testBrokenLinksAndImages()[pri:0, instance:Selenium.tests.BrokenLinksDP@489115ef]" started-at="2025-12-29T22:26:01 IST" name="testBrokenLinksAndImages" finished-at="2025-12-29T22:26:12 IST" duration-ms="10639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBrokenLinksAndImages -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.BrokenLinksDP@489115ef]" started-at="2025-12-29T22:26:12 IST" name="tearDown" finished-at="2025-12-29T22:26:19 IST" duration-ms="6839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.BrokenLinksDP -->
+      <class name="Selenium.tests.DynamicPropertiesDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.DynamicPropertiesDP@198b6731]" started-at="2025-12-29T22:26:40 IST" name="setUpDriver" finished-at="2025-12-29T22:26:47 IST" duration-ms="6413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testDynamicPropertiesSequentially(boolean,boolean,java.lang.String)[pri:0, instance:Selenium.tests.DynamicPropertiesDP@198b6731]" started-at="2025-12-29T22:26:47 IST" name="testDynamicPropertiesSequentially" data-provider="dynamicPropertiesProvider" finished-at="2025-12-29T22:27:00 IST" duration-ms="13389" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[rgba(220, 53, 69, 1)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDynamicPropertiesSequentially -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.DynamicPropertiesDP@198b6731]" started-at="2025-12-29T22:27:00 IST" name="tearDown" finished-at="2025-12-29T22:27:08 IST" duration-ms="7745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.DynamicPropertiesDP -->
+      <class name="Selenium.tests.UploadAndDownloadDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.UploadAndDownloadDP@3857f613]" started-at="2025-12-29T22:26:19 IST" name="setUpDriver" finished-at="2025-12-29T22:26:25 IST" duration-ms="6337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testUploadAndDownloadSequentially(java.lang.String,java.lang.String)[pri:0, instance:Selenium.tests.UploadAndDownloadDP@3857f613]" started-at="2025-12-29T22:26:25 IST" name="testUploadAndDownloadSequentially" data-provider="uploadDownloadProvider" finished-at="2025-12-29T22:26:35 IST" duration-ms="10100" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[C:\Users\keerthana.k\Downloads\sampleFile.jpeg]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[C:\fakepath\sampleFile.jpeg]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUploadAndDownloadSequentially -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.UploadAndDownloadDP@3857f613]" started-at="2025-12-29T22:26:35 IST" name="tearDown" finished-at="2025-12-29T22:26:40 IST" duration-ms="4731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.UploadAndDownloadDP -->
+      <class name="Selenium.tests.LinksDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.LinksDP@15de0b3c]" started-at="2025-12-29T22:25:23 IST" name="setUpDriver" finished-at="2025-12-29T22:25:32 IST" duration-ms="8988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testLinksSequentially(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Selenium.tests.LinksDP@15de0b3c]" started-at="2025-12-29T22:25:32 IST" name="testLinksSequentially" data-provider="linksProvider" finished-at="2025-12-29T22:25:51 IST" duration-ms="19342" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://demoqa.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[201]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Created]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[204]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[No Content]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[301]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Moved Permanently]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[400]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Bad Request]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[401]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Unauthorized]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[403]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[Forbidden]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[404]]>
+              </value>
+            </param>
+            <param index="14">
+              <value>
+                <![CDATA[Not Found]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLinksSequentially -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.LinksDP@15de0b3c]" started-at="2025-12-29T22:25:51 IST" name="tearDown" finished-at="2025-12-29T22:25:55 IST" duration-ms="4249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.LinksDP -->
+      <class name="Selenium.tests.RadioButtonDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.RadioButtonDP@74e52ef6]" started-at="2025-12-29T22:24:13 IST" name="setUpDriver" finished-at="2025-12-29T22:24:19 IST" duration-ms="6476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testRadioButton()[pri:0, instance:Selenium.tests.RadioButtonDP@74e52ef6]" started-at="2025-12-29T22:24:19 IST" name="testRadioButton" finished-at="2025-12-29T22:24:27 IST" duration-ms="8134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRadioButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.RadioButtonDP@74e52ef6]" started-at="2025-12-29T22:24:27 IST" name="tearDown" finished-at="2025-12-29T22:24:31 IST" duration-ms="3893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.RadioButtonDP -->
+      <class name="Selenium.tests.WebTablesDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.WebTablesDP@6ed3ccb2]" started-at="2025-12-29T22:24:31 IST" name="setUpDriver" finished-at="2025-12-29T22:24:38 IST" duration-ms="6556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testWebTableCRUD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Selenium.tests.WebTablesDP@6ed3ccb2]" started-at="2025-12-29T22:24:38 IST" name="testWebTableCRUD" data-provider="webTableCrudProvider" finished-at="2025-12-29T22:24:49 IST" duration-ms="11094" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ram]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Hande]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Ram@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[25]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[100000]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Finance]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Ram]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[ramupdated@gamil.com]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[45]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[ramupdated@gamil.com]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[45]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWebTableCRUD -->
+        <test-method signature="testWebTableCRUD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Selenium.tests.WebTablesDP@6ed3ccb2]" started-at="2025-12-29T22:24:49 IST" name="testWebTableCRUD" data-provider="webTableCrudProvider" finished-at="2025-12-29T22:24:53 IST" duration-ms="3871" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Kriya]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Hande]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kriya@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[40]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[120000]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[IT]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Kriya]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Kriyaupdated@example.com]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[50]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[Kriyaupdated@example.com]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[50]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWebTableCRUD -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.WebTablesDP@6ed3ccb2]" started-at="2025-12-29T22:24:53 IST" name="tearDown" finished-at="2025-12-29T22:25:00 IST" duration-ms="6970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.WebTablesDP -->
+      <class name="Selenium.tests.CheckBoxDP">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:Selenium.tests.CheckBoxDP@62ddbd7e]" started-at="2025-12-29T22:23:51 IST" name="setUpDriver" finished-at="2025-12-29T22:23:57 IST" duration-ms="6516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="testCheckBox(java.util.List,java.util.List)[pri:0, instance:Selenium.tests.CheckBoxDP@62ddbd7e]" started-at="2025-12-29T22:23:57 IST" name="testCheckBox" data-provider="checkboxSelectionsProvider" finished-at="2025-12-29T22:24:06 IST" duration-ms="8745" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[[Ljava.lang.String;@1b1637e1, [Ljava.lang.String;@18151a14, [Ljava.lang.String;@64711bf2, [Ljava.lang.String;@169da7f2]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[[notes, veu, general, excelFile]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckBox -->
+        <test-method signature="testCheckBox(java.util.List,java.util.List)[pri:0, instance:Selenium.tests.CheckBoxDP@62ddbd7e]" started-at="2025-12-29T22:24:06 IST" name="testCheckBox" data-provider="checkboxSelectionsProvider" finished-at="2025-12-29T22:24:09 IST" duration-ms="2874" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[[Ljava.lang.String;@2873d672, [Ljava.lang.String;@3bc735b3, [Ljava.lang.String;@577f9109]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[[react, angular, wordFile]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckBox -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Selenium.tests.CheckBoxDP@62ddbd7e]" started-at="2025-12-29T22:24:09 IST" name="tearDown" finished-at="2025-12-29T22:24:13 IST" duration-ms="4110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.tests.CheckBoxDP -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
